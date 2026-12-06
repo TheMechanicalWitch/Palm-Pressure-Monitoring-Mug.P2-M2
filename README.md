@@ -1,5 +1,8 @@
-# Palm-Pressure-Monitoring-Cup-P2-M2
+# Palm-Pressure Monitoring Cup | P2-M2
 A pressure sensitive cup prop for clinical settings within stroke rehabilitation.
+<img width="2252" height="4000" alt="image" src="https://github.com/user-attachments/assets/9b104a95-9515-4fcb-a0c3-9e40d88a248b" />
+
+
 ## Mark 1
 This is a prototype and will be remade in its entirety for MARK 2, the codebase is substandard and the electronics are unreliable but it does work.
 ### Construction
