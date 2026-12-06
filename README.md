@@ -15,3 +15,5 @@ It is constructed from a 3D-printed body with a recess for a pressure sensor. it
 - 3D-printed parts
 - various M3 screws and nuts
 - Electric tape
+#### Note on the GATT server
+it is a modified example from espressif redundant code has not yet been removed, my modifications are to the gatt_svc, main, and the addition of "cuppy.c" The gatt server implementation is their work.
